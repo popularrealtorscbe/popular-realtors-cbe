@@ -97,7 +97,7 @@ export default async function HomePage() {
               Agri land, plots and sites around Coimbatore
             </h2>
           </Reveal>
-          <div className="mt-8 grid gap-3 sm:grid-cols-3">
+          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {[
               {
                 title: "Agricultural land",
@@ -117,8 +117,20 @@ export default async function HomePage() {
                 href: "/properties?type=industrial",
                 image: SITE_IMAGES.field,
               },
+              {
+                title: "Residential plots",
+                text: "House-site layouts and residential plots in Coimbatore.",
+                href: "/properties?type=residential_plot",
+                image: SITE_IMAGES.residential,
+              },
+              {
+                title: "Dry land",
+                text: "Dry land parcels for farming, hold or conversion talk.",
+                href: "/properties?type=agricultural&q=dry",
+                image: SITE_IMAGES.dryLand,
+              },
             ].map((item, i) => (
-              <Reveal key={item.title} delay={(i + 1) as 1 | 2 | 3}>
+              <Reveal key={item.title} delay={((i % 3) + 1) as 1 | 2 | 3}>
                 <Link
                   href={item.href}
                   className="group relative block aspect-[4/3] overflow-hidden"
@@ -128,7 +140,7 @@ export default async function HomePage() {
                     alt={item.title}
                     fill
                     className="object-cover transition duration-500 group-hover:scale-[1.03]"
-                    sizes="(max-width: 640px) 100vw, 33vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 20vw"
                     unoptimized
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/25 to-transparent" />
@@ -149,7 +161,7 @@ export default async function HomePage() {
             <div className="relative aspect-[4/5] overflow-hidden sm:aspect-[5/4]">
               <Image
                 src={SITE_IMAGES.story}
-                alt="Farmers planting paddy"
+                alt="Plot layout with roads and boundary stones near Coimbatore"
                 fill
                 className="object-cover object-center"
                 sizes="(max-width: 768px) 100vw, 50vw"

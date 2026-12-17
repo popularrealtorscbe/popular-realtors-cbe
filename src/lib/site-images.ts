@@ -4,11 +4,14 @@
  */
 export const SITE_IMAGES = {
   hero: "/listings/hero-customer.jpg",
-  story: "/listings/hero-indian-paddy.jpg",
+  /** Our story: DTCP-style layout plots (client photo) */
+  story: "/listings/story-plot-layout.jpg",
   values: "/listings/hero-indian-farmers.jpg",
   land: "/listings/land-indian.jpg",
   farm: "/listings/farm-green.jpg",
   field: "/listings/land-open.jpg",
+  residential: "/listings/deal-residential-plots.jpg",
+  dryLand: "/listings/deal-dry-land.jpg",
   /** Contact / office mood: open plot ground, not veggies */
   contact: "/listings/land-open.jpg",
   contactAlt: "/listings/land-indian.jpg",
